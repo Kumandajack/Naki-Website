@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<head>
+<title>website</title>
+</head>
+<body>
+ <h1><marquee>NAKI TUTORING SERVICES</marquee></h1>
+ <h2><center> learn.build.grow</center></h2>
+ <form method = "POST"  action = "/add">
+ <input name = "student" placeholder = "Learner name">
+ <button type ="submit"><center>Add</center>  </button>
+</form>
+</body>
+</html>
+    
